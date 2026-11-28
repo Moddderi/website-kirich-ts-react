@@ -165,7 +165,7 @@ export const SelectTypePage = () => {
                 >
                   {cartCount > 0 && (
                     <span
-                      className="absolute right-4 top-4 flex min-h-7 min-w-7 items-center justify-center rounded-full bg-accent px-2 text-xs font-bold text-white shadow-md"
+                      className="absolute right-4 top-4 flex min-h-7 min-w-7 items-center justify-center rounded-full bg-accent px-2 text-xs font-bold text-[#fff] shadow-md"
                       aria-label={t("selectType.cartBadge", { count: cartCount })}
                     >
                       {cartCount}
@@ -216,7 +216,7 @@ export const SelectTypePage = () => {
                         className={`absolute -right-1 -top-1 flex h-5 min-w-5 items-center justify-center rounded-full px-1 text-[10px] font-bold ${
                           active
                             ? "bg-white text-accent"
-                            : "bg-accent text-white"
+                            : "bg-accent text-[#fff]"
                         }`}
                       >
                         {progCount}
