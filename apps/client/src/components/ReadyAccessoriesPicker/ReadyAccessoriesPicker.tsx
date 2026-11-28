@@ -145,7 +145,7 @@ export const ReadyAccessoriesPicker = () => {
                           }
                           className={`rounded-full border px-2.5 py-1 text-[10px] font-semibold leading-snug transition-colors ${
                             active
-                              ? "border-accent bg-accent text-white"
+                              ? "border-accent bg-accent text-[#fff]"
                               : "border-stone-200 text-stone-600 hover:border-stone-400"
                           }`}
                         >
