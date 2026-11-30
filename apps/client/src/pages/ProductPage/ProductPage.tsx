@@ -368,7 +368,7 @@ export const ProductPage: React.FC = () => {
                           onClick={() => setSelectedSize(size)}
                           className={`min-h-12 rounded-2xl border px-4 py-3 text-xs font-bold tracking-wide transition-all active:scale-95 ${
                             isSizeSelected
-                              ? "border-accent bg-accent text-[#fff]"
+                              ? "border-[#fff] bg-[#fff] text-[#0c0c0c]"
                               : "border-stone-900/15 text-stone-700 hover:border-stone-900"
                           }`}
                         >
